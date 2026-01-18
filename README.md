@@ -1,8 +1,6 @@
 # 🎓 AutoGen StudyBuddy
 **Powered by AutoGen Multi-Agent AI + OpenAI**
 
-🌐 **[View Live Application](https://autogen-study-buddy.vercel.app/)**
-
 > **Transform how you learn. Enter any topic, upload your study materials, and watch AI agents collaborate to build personalized learning plans and adaptive quizzes—in seconds.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -265,9 +263,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-[🌐 Live Demo](https://autogen-study-buddy.vercel.app/) 
----
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
